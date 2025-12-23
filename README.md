@@ -1,5 +1,3 @@
----
-
 # Groq-Powered Chatbot with Memory (Streamlit)
 
 This repository contains a Streamlit application (`app.py`) that serves as a user-friendly interface for Groq's Large Language Models (LLMs). The code includes two versions: a basic stateless chatbot (commented out) and an advanced, stateful chatbot that mimics the "ChatGPT" experience with session management.
