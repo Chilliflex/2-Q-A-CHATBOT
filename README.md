@@ -1,5 +1,3 @@
-Here is a detailed `README.md` file explaining the provided `app.py` code.
-
 ---
 
 # Groq-Powered Chatbot with Memory (Streamlit)
